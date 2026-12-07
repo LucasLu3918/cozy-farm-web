@@ -1,0 +1,10 @@
+# Cozy Farm 公開版 — Cloudflare Workers 靜態資產部署
+# 部署後網址：https://cozy-farm.owl3918.workers.dev（子網域比照 lucas-lab 慣例）
+# 多人連線不在此 Worker 內：客戶端直連 wss://cozy-farm-realtime.onrender.com/ws
+name = "cozy-farm"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./dist"
+# 單頁應用：未知路徑一律回 index.html（遊戲本身無伺服器路由，此設定僅防深連結 404）
+not_found_handling = "single-page-application"
